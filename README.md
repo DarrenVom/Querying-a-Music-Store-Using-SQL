@@ -8,5 +8,5 @@ Skills:
 * SQL Joins
 * SQL Aggregations (NULLs, COUNT, MIN, Max, AVG, GROUP BY, DISTINCT, CASE Statements, Date Functions) 
 * SQL Subqueries and Temporary Tables (WITH, Nested) 
-* SQL Window Functions (Ranks, LAG, LEAD) 
+* SQL Window Functions (Ranks, LAG, LEAD, percentiles) 
 * Data Cleaning 
